@@ -1,0 +1,13 @@
+[Unit]
+Description=Home 3D viewer with a same-origin Home API proxy
+After=home-automation-api.service
+StartLimitIntervalSec=0
+
+[Service]
+ExecStart=/usr/bin/python3 %h/apps/home-3d/serve/home3d_server.py --bind 10.0.0.91 --port 8093 --site %h/apps/home-3d/site --api 127.0.0.1:8077 --origin http://10.0.0.91:8093
+Restart=on-failure
+RestartSec=5s
+NoNewPrivileges=yes
+
+[Install]
+WantedBy=default.target
