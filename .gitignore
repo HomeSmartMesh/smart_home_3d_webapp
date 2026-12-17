@@ -1,3 +1,4 @@
 node_modules
 user.json
 user.mano.json
+__pycache__/
