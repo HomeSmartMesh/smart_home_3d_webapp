@@ -1,6 +1,6 @@
 [Unit]
 Description=Home 3D viewer with a same-origin Home API proxy
-After=home-automation-api.service
+After=home-api.service
 StartLimitIntervalSec=0
 
 [Service]
